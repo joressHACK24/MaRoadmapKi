@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# SPA : toutes les URLs renvoient vers index.html (utile pour la PWA et les chemins profonds)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
